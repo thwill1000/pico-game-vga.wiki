@@ -45,7 +45,7 @@ Do
 Loop
 ```
 
-# Using PIO
+## Using PIO
 by @Volhout
 ```BASIC
 'test for PIO SPI for 2 NES controllers
