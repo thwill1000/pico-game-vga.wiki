@@ -1,5 +1,3 @@
-# Reading the NES gamepads
-
 _This is placeholder content awaiting validation and correction against the v1.4 PCB_
 
 ## Using pure MMBasic
